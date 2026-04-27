@@ -30,4 +30,9 @@ public class User extends Person {
     public Role getRole() {
         return role;
     }
+
+    @Override
+    public String toString() {
+        return STR."User{password='\{password}', role=\{role}}";
+    }
 }

@@ -6,5 +6,5 @@ import java.util.List;
 import java.util.Optional;
 
 public interface UserDAO extends GenericDAO<User, Integer> {
-    boolean findByEmailAndPassword(String username, String password);
+    Optional<User> findByEmail(String username);
 }
